@@ -17,4 +17,4 @@ Klassifikation (Titanic dataset) oder Regression (Boston housing-prices)
 * run this command:  !git clone https://github.com/audiocarnage/introduction-machine-learning.git
 
 # Local setup
-You will need to install [GraphViz](https://www.graphviz.org/download/) and add it to your PATH.
+If you want to draw the decision trees you will need to install [GraphViz](https://www.graphviz.org/download/) and add it to your PATH.
