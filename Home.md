@@ -1,1 +1,2 @@
-Welcome to the introduction-machine-learning wiki!
+# Welcome to the introduction to machine learning wiki
+
