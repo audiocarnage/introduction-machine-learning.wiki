@@ -12,7 +12,9 @@ Klassifikation (Titanic dataset) oder Regression (Boston housing-prices)
 * K-Nearest Neighbors (KNN)
 * K-Means (clustering)
 
-# Setup environment
+# Setup in the cloud
 * Go to https://colab.research.google.com/
 * run this command:  !git clone https://github.com/audiocarnage/introduction-machine-learning.git
 
+# Local setup
+You will need to install [GraphViz](https://www.graphviz.org/download/) and add it to your PATH.
